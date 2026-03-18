@@ -1,0 +1,9 @@
+{
+  "validUser": {
+    "name": "Automation Tester",
+    "email": "tester@mail.com",
+    "phone": "9876543210",
+    "product": "Laptop",
+    "quantity": "5"
+  }
+}
